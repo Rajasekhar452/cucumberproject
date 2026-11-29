@@ -8,11 +8,10 @@ module.exports = {
         require: ["step-definitions1/**/*.ts"],
 
         format: [
-            "progress",
-            "summary",
-            "allure-cucumberjs/reporter",
-            "html:reports/cucumber-report.html"
-        ],
+    "progress",
+    "summary",
+    "html:Cucumber-Reports/cucumber-report.html"
+     ],
 
         formatOptions: {
             resultsDir: "allure-results"
