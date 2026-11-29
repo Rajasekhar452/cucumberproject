@@ -9,6 +9,7 @@ module.exports = {
 
         format: [
             "progress",
+            "summary",
             "allure-cucumberjs/reporter",
             "html:reports/cucumber-report.html"
         ],
