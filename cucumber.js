@@ -1,3 +1,4 @@
+
 module.exports = {
     default: {
         paths: ["features/**/*.feature"],
@@ -6,7 +7,14 @@ module.exports = {
 
         require: ["step-definitions1/**/*.ts"],
 
-        format:["progress","html:reports/cucumber-report.html"]
-        
+        format: [
+            "progress",
+            "allure-cucumberjs/reporter",
+            "html:reports/cucumber-report.html"
+        ],
+
+        formatOptions: {
+            resultsDir: "allure-results"
+        }
     }
 };
